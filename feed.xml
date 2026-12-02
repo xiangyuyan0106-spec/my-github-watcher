@@ -2,6 +2,48 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD🚀 新项目: ParityLock/VoidBox</title>
+      <link>https://github.com/ParityLock/VoidBox</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Local Windows Sandbox malware analysis tool (Any.Run-inspired): behavioral analyzer, YARA scanner, TLS SNI / PCAP-Lite, crypto-clipper watchdog &amp; right-click VirusTotal checker. | 最后推送: 2026-12-01T23:42:31Z | 最后更新: 2026-12-02T01:37:33Z</description>
+      <pubDate>2026-12-02T01:58:54Z</pubDate>
+      <guid isPermaLink="true">https://github.com/ParityLock/VoidBox?new=1&amp;ts=1796176734</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: danielguillaumont/daredevil</title>
+      <link>https://github.com/danielguillaumont/daredevil</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Detects EDR blinding (kill, silence, deceive, erase) by treating silence as a signal. It cross-checks independent telemetry senses in Microsoft Sentinel and Defender XDR, and every detection is proven by a safe lab emulation. | 最后推送: 2026-12-01T21:26:41Z | 最后更新: 2026-12-01T17:59:14Z</description>
+      <pubDate>2026-12-02T01:58:54Z</pubDate>
+      <guid isPermaLink="true">https://github.com/danielguillaumont/daredevil?new=1&amp;ts=1796176734</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: gmh5225/awesome-game-security</title>
+      <link>https://github.com/gmh5225/awesome-game-security</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: awesome game security [Welcome to PR] | 最后推送: 2026-12-02T01:56:26Z | 最后更新: 2026-12-01T22:54:42Z</description>
+      <pubDate>2026-12-02T01:58:54Z</pubDate>
+      <guid isPermaLink="true">https://github.com/gmh5225/awesome-game-security?updated=1&amp;ts=1796176734</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: didntchooseaname/loldrivers-database</title>
+      <link>https://github.com/didntchooseaname/loldrivers-database</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: LolDrivers Database is a project based on loldrivers.io with enhanced filtering, searching capabilities as well as a Microsoft drivers blocklist check. | 最后推送: 2026-12-01T16:12:00Z | 最后更新: 2026-12-01T20:16:06Z</description>
+      <pubDate>2026-12-02T01:58:54Z</pubDate>
+      <guid isPermaLink="true">https://github.com/didntchooseaname/loldrivers-database?updated=1&amp;ts=1796176734</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: yogsec/Hacking-Tools</title>
+      <link>https://github.com/yogsec/Hacking-Tools</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: A curated list of 900+ penetration testing and ethical hacking tools. | 最后推送: 2026-12-01T11:44:15Z | 最后更新: 2026-12-01T23:59:16Z</description>
+      <pubDate>2026-12-02T01:58:54Z</pubDate>
+      <guid isPermaLink="true">https://github.com/yogsec/Hacking-Tools?updated=1&amp;ts=1796176734</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: JoasASantos/Awesome-Red-Team-Operations</title>
+      <link>https://github.com/JoasASantos/Awesome-Red-Team-Operations</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: No description | 最后推送: 2026-11-23T19:02:15Z | 最后更新: 2026-12-01T04:20:27Z</description>
+      <pubDate>2026-12-02T01:58:54Z</pubDate>
+      <guid isPermaLink="true">https://github.com/JoasASantos/Awesome-Red-Team-Operations?updated=1&amp;ts=1796176734</guid>
+    </item>
+    <item>
       <title>BYOVD📢 更新: gmh5225/awesome-game-security</title>
       <link>https://github.com/gmh5225/awesome-game-security</link>
       <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: awesome game security [Welcome to PR] | 最后推送: 2026-12-01T01:32:00Z | 最后更新: 2026-12-01T01:00:49Z</description>
@@ -102205,6 +102247,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:44:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:58:54 GMT</lastBuildDate>
   </channel>
 </rss>
