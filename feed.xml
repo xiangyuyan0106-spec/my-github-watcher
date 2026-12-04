@@ -2,6 +2,48 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD🚀 新项目: ExSIEM/ExSIEM</title>
+      <link>https://github.com/ExSIEM/ExSIEM</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Main ExSIEM Repo | 最后推送: 2026-12-04T04:37:08Z | 最后更新: 2026-12-04T02:56:30Z</description>
+      <pubDate>2026-12-04T07:44:01Z</pubDate>
+      <guid isPermaLink="true">https://github.com/ExSIEM/ExSIEM?new=1&amp;ts=1796370241</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: gmh5225/awesome-game-security</title>
+      <link>https://github.com/gmh5225/awesome-game-security</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: awesome game security [Welcome to PR] | 最后推送: 2026-12-04T07:40:19Z | 最后更新: 2026-12-04T05:18:59Z</description>
+      <pubDate>2026-12-04T07:44:01Z</pubDate>
+      <guid isPermaLink="true">https://github.com/gmh5225/awesome-game-security?updated=1&amp;ts=1796370241</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: ParityLock/VoidBox</title>
+      <link>https://github.com/ParityLock/VoidBox</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: Local Windows Sandbox malware analysis tool (Any.Run-inspired): behavioral analyzer, YARA scanner, TLS SNI / PCAP-Lite, crypto-clipper watchdog &amp; right-click VirusTotal checker. | 最后推送: 2026-12-04T00:24:27Z | 最后更新: 2026-12-03T17:52:29Z</description>
+      <pubDate>2026-12-04T07:44:01Z</pubDate>
+      <guid isPermaLink="true">https://github.com/ParityLock/VoidBox?updated=1&amp;ts=1796370242</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: yogsec/Hacking-Tools</title>
+      <link>https://github.com/yogsec/Hacking-Tools</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: A curated list of 900+ penetration testing and ethical hacking tools. | 最后推送: 2026-12-02T12:20:45Z | 最后更新: 2026-12-03T16:52:20Z</description>
+      <pubDate>2026-12-04T07:44:01Z</pubDate>
+      <guid isPermaLink="true">https://github.com/yogsec/Hacking-Tools?updated=1&amp;ts=1796370242</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: killvxk/gitweekly</title>
+      <link>https://github.com/killvxk/gitweekly</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: 收集各种有趣的github项目 | 最后推送: 2026-11-30T17:55:04Z | 最后更新: 2026-12-04T02:55:14Z</description>
+      <pubDate>2026-12-04T07:44:01Z</pubDate>
+      <guid isPermaLink="true">https://github.com/killvxk/gitweekly?updated=1&amp;ts=1796370242</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: wesmar/kvc</title>
+      <link>https://github.com/wesmar/kvc</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: KVC enables unsigned driver loading via DSE bypass (g_CiOptions patch, skci.dll hijack, SeCiCallbacks redirection) and PP/PPL manipulation for LSASS memory dumping on modern Windows with HVCI/VBS. | 最后推送: 2026-11-14T10:13:38Z | 最后更新: 2026-12-03T07:16:17Z</description>
+      <pubDate>2026-12-04T07:44:01Z</pubDate>
+      <guid isPermaLink="true">https://github.com/wesmar/kvc?updated=1&amp;ts=1796370242</guid>
+    </item>
+    <item>
       <title>BYOVD📢 更新: gmh5225/awesome-game-security</title>
       <link>https://github.com/gmh5225/awesome-game-security</link>
       <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: awesome game security [Welcome to PR] | 最后推送: 2026-12-03T06:45:47Z | 最后更新: 2026-12-02T23:53:22Z</description>
@@ -102275,6 +102317,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:53:58 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:44:02 GMT</lastBuildDate>
   </channel>
 </rss>
