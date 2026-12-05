@@ -1,11 +1,12 @@
 https://github.com/gmh5225/awesome-game-security
+https://github.com/J1ezds/some-star
+https://github.com/aarohasapkota/threat-hunt-2026
+https://github.com/xiangyuyan0106-spec/my-github-watcher
+https://github.com/FzRsLLaSheR/TheWatcher
 https://github.com/yogsec/Hacking-Tools
 https://github.com/ParityLock/VoidBox
 https://github.com/ExSIEM/ExSIEM
-https://github.com/xiangyuyan0106-spec/my-github-watcher
-https://github.com/FzRsLLaSheR/TheWatcher
 https://github.com/didntchooseaname/loldrivers-database
-https://github.com/J1ezds/some-star
 https://github.com/RanaKhan77/awesome-cyber-security-heaven
 https://github.com/enhansome/enhansome-game-security
 https://github.com/danielguillaumont/daredevil
@@ -27,4 +28,3 @@ https://github.com/delaccont-sketch/Axis-core
 https://github.com/XxangelsosoxX/MultiSkrip
 https://github.com/K1venn/RedCastleProcessKiller
 https://github.com/Manyl123/XwormKiller
-https://github.com/danhowett/trace
