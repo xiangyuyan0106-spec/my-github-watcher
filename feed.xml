@@ -2,6 +2,27 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD📢 更新: gmh5225/awesome-game-security</title>
+      <link>https://github.com/gmh5225/awesome-game-security</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: awesome game security [Welcome to PR] | 最后推送: 2026-12-06T20:15:22Z | 最后更新: 2026-12-06T15:30:44Z</description>
+      <pubDate>2026-12-06T20:18:09Z</pubDate>
+      <guid isPermaLink="true">https://github.com/gmh5225/awesome-game-security?updated=1&amp;ts=1796588289</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: yogsec/Hacking-Tools</title>
+      <link>https://github.com/yogsec/Hacking-Tools</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: A curated list of 900+ penetration testing and ethical hacking tools. | 最后推送: 2026-12-06T08:38:33Z | 最后更新: 2026-12-06T16:16:06Z</description>
+      <pubDate>2026-12-06T20:18:09Z</pubDate>
+      <guid isPermaLink="true">https://github.com/yogsec/Hacking-Tools?updated=1&amp;ts=1796588289</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: ParityLock/VoidBox</title>
+      <link>https://github.com/ParityLock/VoidBox</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: Local Windows Sandbox malware analysis tool (Any.Run-inspired): behavioral analyzer, YARA scanner, TLS SNI / PCAP-Lite, crypto-clipper watchdog &amp; right-click VirusTotal checker. | 最后推送: 2026-12-04T11:50:35Z | 最后更新: 2026-12-06T12:18:55Z</description>
+      <pubDate>2026-12-06T20:18:09Z</pubDate>
+      <guid isPermaLink="true">https://github.com/ParityLock/VoidBox?updated=1&amp;ts=1796588289</guid>
+    </item>
+    <item>
       <title>BYOVD📢 更新: yogsec/Hacking-Tools</title>
       <link>https://github.com/yogsec/Hacking-Tools</link>
       <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: A curated list of 900+ penetration testing and ethical hacking tools. | 最后推送: 2026-12-05T13:03:47Z | 最后更新: 2026-12-05T22:30:39Z</description>
@@ -102422,6 +102443,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 07:05:52 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:18:10 GMT</lastBuildDate>
   </channel>
 </rss>
