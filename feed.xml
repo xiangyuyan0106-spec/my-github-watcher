@@ -2,6 +2,20 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD📢 更新: yogsec/Hacking-Tools</title>
+      <link>https://github.com/yogsec/Hacking-Tools</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: A curated list of 900+ penetration testing and ethical hacking tools. | 最后推送: 2026-12-05T13:03:47Z | 最后更新: 2026-12-05T22:30:39Z</description>
+      <pubDate>2026-12-06T07:05:52Z</pubDate>
+      <guid isPermaLink="true">https://github.com/yogsec/Hacking-Tools?updated=1&amp;ts=1796540752</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: ParityLock/VoidBox</title>
+      <link>https://github.com/ParityLock/VoidBox</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: Local Windows Sandbox malware analysis tool (Any.Run-inspired): behavioral analyzer, YARA scanner, TLS SNI / PCAP-Lite, crypto-clipper watchdog &amp; right-click VirusTotal checker. | 最后推送: 2026-12-04T11:50:35Z | 最后更新: 2026-12-05T21:09:27Z</description>
+      <pubDate>2026-12-06T07:05:52Z</pubDate>
+      <guid isPermaLink="true">https://github.com/ParityLock/VoidBox?updated=1&amp;ts=1796540752</guid>
+    </item>
+    <item>
       <title>BYOVD📢 更新: gmh5225/awesome-game-security</title>
       <link>https://github.com/gmh5225/awesome-game-security</link>
       <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: awesome game security [Welcome to PR] | 最后推送: 2026-12-05T20:13:57Z | 最后更新: 2026-12-05T12:16:11Z</description>
@@ -102408,6 +102422,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 20:17:10 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:05:52 GMT</lastBuildDate>
   </channel>
 </rss>
