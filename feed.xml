@@ -4,6 +4,27 @@
     <item>
       <title>BYOVD📢 更新: gmh5225/awesome-game-security</title>
       <link>https://github.com/gmh5225/awesome-game-security</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: awesome game security [Welcome to PR] | 最后推送: 2026-12-07T07:42:22Z | 最后更新: 2026-12-07T06:25:08Z</description>
+      <pubDate>2026-12-07T07:43:32Z</pubDate>
+      <guid isPermaLink="true">https://github.com/gmh5225/awesome-game-security?updated=1&amp;ts=1796629412</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: ParityLock/VoidBox</title>
+      <link>https://github.com/ParityLock/VoidBox</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: Local Windows Sandbox malware analysis tool (Any.Run-inspired): behavioral analyzer, YARA scanner, TLS SNI / PCAP-Lite, crypto-clipper watchdog &amp; right-click VirusTotal checker. | 最后推送: 2026-12-04T11:50:35Z | 最后更新: 2026-12-06T23:32:00Z</description>
+      <pubDate>2026-12-07T07:43:32Z</pubDate>
+      <guid isPermaLink="true">https://github.com/ParityLock/VoidBox?updated=1&amp;ts=1796629412</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: tkmru/awesome-edr-bypass</title>
+      <link>https://github.com/tkmru/awesome-edr-bypass</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: Awesome EDR Bypass Resources For Ethical Hacking | 最后推送: 2026-11-15T14:27:43Z | 最后更新: 2026-12-06T20:27:34Z</description>
+      <pubDate>2026-12-07T07:43:32Z</pubDate>
+      <guid isPermaLink="true">https://github.com/tkmru/awesome-edr-bypass?updated=1&amp;ts=1796629412</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: gmh5225/awesome-game-security</title>
+      <link>https://github.com/gmh5225/awesome-game-security</link>
       <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: awesome game security [Welcome to PR] | 最后推送: 2026-12-06T20:15:22Z | 最后更新: 2026-12-06T15:30:44Z</description>
       <pubDate>2026-12-06T20:18:09Z</pubDate>
       <guid isPermaLink="true">https://github.com/gmh5225/awesome-game-security?updated=1&amp;ts=1796588289</guid>
@@ -102443,6 +102464,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 20:18:10 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:43:32 GMT</lastBuildDate>
   </channel>
 </rss>
