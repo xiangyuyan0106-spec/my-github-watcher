@@ -2,6 +2,41 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD🚀 新项目: S1lkys/Client-Checks</title>
+      <link>https://github.com/S1lkys/Client-Checks</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Tools and Scripts to use in Client Engangements | 最后推送: 2026-12-11T14:24:25Z | 最后更新: 2026-12-09T09:54:43Z</description>
+      <pubDate>2026-12-11T14:46:04Z</pubDate>
+      <guid isPermaLink="true">https://github.com/S1lkys/Client-Checks?new=1&amp;ts=1797000364</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: gmh5225/awesome-game-security</title>
+      <link>https://github.com/gmh5225/awesome-game-security</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: awesome game security [Welcome to PR] | 最后推送: 2026-12-11T14:41:11Z | 最后更新: 2026-12-11T11:39:43Z</description>
+      <pubDate>2026-12-11T14:46:04Z</pubDate>
+      <guid isPermaLink="true">https://github.com/gmh5225/awesome-game-security?updated=1&amp;ts=1797000364</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: yogsec/Hacking-Tools</title>
+      <link>https://github.com/yogsec/Hacking-Tools</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: A curated list of 900+ penetration testing and ethical hacking tools. | 最后推送: 2026-12-11T11:41:22Z | 最后更新: 2026-12-11T10:45:18Z</description>
+      <pubDate>2026-12-11T14:46:04Z</pubDate>
+      <guid isPermaLink="true">https://github.com/yogsec/Hacking-Tools?updated=1&amp;ts=1797000364</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: tkmru/awesome-edr-bypass</title>
+      <link>https://github.com/tkmru/awesome-edr-bypass</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: Awesome EDR Bypass Resources For Ethical Hacking | 最后推送: 2026-11-15T14:27:43Z | 最后更新: 2026-12-11T14:08:30Z</description>
+      <pubDate>2026-12-11T14:46:04Z</pubDate>
+      <guid isPermaLink="true">https://github.com/tkmru/awesome-edr-bypass?updated=1&amp;ts=1797000364</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: wesmar/kvc</title>
+      <link>https://github.com/wesmar/kvc</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: KVC enables unsigned driver loading via DSE bypass (g_CiOptions patch, skci.dll hijack, SeCiCallbacks redirection) and PP/PPL manipulation for LSASS memory dumping on modern Windows with HVCI/VBS. | 最后推送: 2026-11-14T10:13:38Z | 最后更新: 2026-12-11T04:39:26Z</description>
+      <pubDate>2026-12-11T14:46:04Z</pubDate>
+      <guid isPermaLink="true">https://github.com/wesmar/kvc?updated=1&amp;ts=1797000364</guid>
+    </item>
+    <item>
       <title>BYOVD🚀 新项目: mbambosiphiwamandla-prog/byovdwatch</title>
       <link>https://github.com/mbambosiphiwamandla-prog/byovdwatch</link>
       <description>新发现的BYOVD/EDR对抗项目。描述: Detects signed-driver (BYOVD) AV-killers in Windows event logs and proves the detections with a simulation harness. Inspired by the Emperador SystemKiller attack. Project 11 of #100ProjectsOfCybersecurity. | 最后推送: 2026-12-10T19:37:33Z | 最后更新: 2026-12-10T19:40:08Z</description>
@@ -102646,6 +102681,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 22:21:22 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:46:04 GMT</lastBuildDate>
   </channel>
 </rss>
