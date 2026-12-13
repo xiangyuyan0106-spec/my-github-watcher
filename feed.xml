@@ -2,6 +2,48 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD🚀 新项目: xstrace/Delta</title>
+      <link>https://github.com/xstrace/Delta</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Open Threat Knowledge Base &amp; Zero-Regex Detection Intelligence Feeds (UA / Domain / URL / Process / Cmdline / BYOVD Driver) | 最后推送: 2026-12-12T17:59:08Z | 最后更新: 2026-12-12T16:50:12Z</description>
+      <pubDate>2026-12-13T04:14:45Z</pubDate>
+      <guid isPermaLink="true">https://github.com/xstrace/Delta?new=1&amp;ts=1797135285</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: jjam3774/ruby-devops-toolkit</title>
+      <link>https://github.com/jjam3774/ruby-devops-toolkit</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Ruby scripts for Linux and Windows DevOps: file perission SUID/SGID auditing, NTP fleet drift monitorin, and Windows service security auditing via WMI. | 最后推送: 2026-12-12T17:13:08Z | 最后更新: 2026-10-26T15:19:40Z</description>
+      <pubDate>2026-12-13T04:14:45Z</pubDate>
+      <guid isPermaLink="true">https://github.com/jjam3774/ruby-devops-toolkit?new=1&amp;ts=1797135285</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: indocanadian416/CyberDetect</title>
+      <link>https://github.com/indocanadian416/CyberDetect</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: No description | 最后推送: 2026-12-12T15:06:25Z | 最后更新: 2026-11-19T17:23:14Z</description>
+      <pubDate>2026-12-13T04:14:45Z</pubDate>
+      <guid isPermaLink="true">https://github.com/indocanadian416/CyberDetect?new=1&amp;ts=1797135285</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: JameZUK/Arkana</title>
+      <link>https://github.com/JameZUK/Arkana</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Arkana - Your entire malware analysis lab, behind one AI prompt. 250+ MCP tools for binary analysis with Claude Code or other MCP | 最后推送: 2026-12-12T12:08:00Z | 最后更新: 2026-12-11T01:43:09Z</description>
+      <pubDate>2026-12-13T04:14:45Z</pubDate>
+      <guid isPermaLink="true">https://github.com/JameZUK/Arkana?new=1&amp;ts=1797135285</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: yogsec/Hacking-Tools</title>
+      <link>https://github.com/yogsec/Hacking-Tools</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: A curated list of 900+ penetration testing and ethical hacking tools. | 最后推送: 2026-12-13T04:00:24Z | 最后更新: 2026-12-13T02:39:53Z</description>
+      <pubDate>2026-12-13T04:14:45Z</pubDate>
+      <guid isPermaLink="true">https://github.com/yogsec/Hacking-Tools?updated=1&amp;ts=1797135285</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: gmh5225/awesome-game-security</title>
+      <link>https://github.com/gmh5225/awesome-game-security</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: awesome game security [Welcome to PR] | 最后推送: 2026-12-13T04:04:33Z | 最后更新: 2026-12-13T01:40:27Z</description>
+      <pubDate>2026-12-13T04:14:45Z</pubDate>
+      <guid isPermaLink="true">https://github.com/gmh5225/awesome-game-security?updated=1&amp;ts=1797135285</guid>
+    </item>
+    <item>
       <title>BYOVD🚀 新项目: Hika-sec/Terminator</title>
       <link>https://github.com/Hika-sec/Terminator</link>
       <description>新发现的BYOVD/EDR对抗项目。描述: Windows Ring0 process termination via BYOVD, abusing vulnerable signed drivers. Supports process discovery and kernel-level termination. Demonstrates driver abuse risks and EDR evasion, highlighting the need for driver blocklists, integrity checks, and kernel threat monitoring. | 最后推送: 2026-12-12T00:07:00Z | 最后更新: 2026-12-11T11:35:16Z</description>
@@ -102730,6 +102772,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 09:20:22 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 04:14:46 GMT</lastBuildDate>
   </channel>
 </rss>
