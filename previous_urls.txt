@@ -1,16 +1,17 @@
 https://github.com/gmh5225/awesome-game-security
-https://github.com/J1ezds/some-star
-https://github.com/FzRsLLaSheR/TheWatcher
+https://github.com/pjcampbe11/velociraptor-detection-stack
+https://github.com/xstrace/Delta
+https://github.com/didntchooseaname/loldrivers-database
 https://github.com/xiangyuyan0106-spec/my-github-watcher
+https://github.com/FzRsLLaSheR/TheWatcher
+https://github.com/J1ezds/some-star
 https://github.com/yogsec/Hacking-Tools
 https://github.com/indocanadian416/CyberDetect
-https://github.com/didntchooseaname/loldrivers-database
 https://github.com/ExSIEM/ExSIEM
 https://github.com/jjam3774/ruby-devops-toolkit
 https://github.com/killvxk/gitweekly
 https://github.com/RanaKhan77/awesome-cyber-security-heaven
 https://github.com/Ghostasky/ALLStarRepo
-https://github.com/xstrace/Delta
 https://github.com/b1ank1108/awesome-stars
 https://github.com/JameZUK/Arkana
 https://github.com/Hika-sec/Terminator
@@ -27,4 +28,3 @@ https://github.com/The-Sword-of-Constantine/UsingBYOVD
 https://github.com/JoasASantos/Awesome-Red-Team-Operations
 https://github.com/GermanAizek/PDFWKRNL
 https://github.com/PseudoSyntax/Sudo-Z
-https://github.com/Dragon-Lady/linux-supply-chain-guard
