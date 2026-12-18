@@ -2,6 +2,27 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD📢 更新: yogsec/Hacking-Tools</title>
+      <link>https://github.com/yogsec/Hacking-Tools</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: A curated list of 900+ penetration testing and ethical hacking tools. | 最后推送: 2026-12-17T15:27:48Z | 最后更新: 2026-12-18T09:31:06Z</description>
+      <pubDate>2026-12-18T12:26:27Z</pubDate>
+      <guid isPermaLink="true">https://github.com/yogsec/Hacking-Tools?updated=1&amp;ts=1797596787</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: JameZUK/Arkana</title>
+      <link>https://github.com/JameZUK/Arkana</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: Arkana - Your entire malware analysis lab, behind one AI prompt. 250+ MCP tools for binary analysis with Claude Code or other MCP | 最后推送: 2026-12-12T12:08:00Z | 最后更新: 2026-12-18T05:29:34Z</description>
+      <pubDate>2026-12-18T12:26:27Z</pubDate>
+      <guid isPermaLink="true">https://github.com/JameZUK/Arkana?updated=1&amp;ts=1797596787</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: JoasASantos/Awesome-Red-Team-Operations</title>
+      <link>https://github.com/JoasASantos/Awesome-Red-Team-Operations</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: No description | 最后推送: 2026-11-23T19:02:15Z | 最后更新: 2026-12-18T08:19:18Z</description>
+      <pubDate>2026-12-18T12:26:27Z</pubDate>
+      <guid isPermaLink="true">https://github.com/JoasASantos/Awesome-Red-Team-Operations?updated=1&amp;ts=1797596787</guid>
+    </item>
+    <item>
       <title>BYOVD🚀 新项目: Dragon-Lady/linux-supply-chain-guard</title>
       <link>https://github.com/Dragon-Lady/linux-supply-chain-guard</link>
       <description>新发现的BYOVD/EDR对抗项目。描述: Read-only Linux host checker for supply-chain incident response, including vulnerable kernel posture, risky module state, and known developer-tooling persistence indicators | 最后推送: 2026-12-18T00:12:20Z | 最后更新: 2026-10-30T01:13:43Z</description>
@@ -102996,6 +103017,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 04:58:21 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:26:27 GMT</lastBuildDate>
   </channel>
 </rss>
