@@ -1,8 +1,9 @@
-https://github.com/indocanadian416/CyberDetect
-https://github.com/killvxk/gitweekly
 https://github.com/gmh5225/awesome-game-security
+https://github.com/yogsec/Hacking-Tools
+https://github.com/killvxk/gitweekly
 https://github.com/xiangyuyan0106-spec/my-github-watcher
 https://github.com/FzRsLLaSheR/TheWatcher
+https://github.com/indocanadian416/CyberDetect
 https://github.com/ExSIEM/ExSIEM
 https://github.com/didntchooseaname/loldrivers-database
 https://github.com/l0n3m4n/SearchToolkit
@@ -13,7 +14,6 @@ https://github.com/Dragon-Lady/linux-supply-chain-guard
 https://github.com/RichardBarron27/RichardBarron27
 https://github.com/danielguillaumont/daredevil
 https://github.com/pjcampbe11/velociraptor-detection-stack
-https://github.com/yogsec/Hacking-Tools
 https://github.com/ParityLock/VoidBox
 https://github.com/xstrace/Delta
 https://github.com/RanaKhan77/awesome-cyber-security-heaven
