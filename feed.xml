@@ -2,6 +2,20 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD📢 更新: gmh5225/awesome-game-security</title>
+      <link>https://github.com/gmh5225/awesome-game-security</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: awesome game security [Welcome to PR] | 最后推送: 2026-12-21T14:32:24Z | 最后更新: 2026-12-21T14:48:25Z</description>
+      <pubDate>2026-12-21T14:52:14Z</pubDate>
+      <guid isPermaLink="true">https://github.com/gmh5225/awesome-game-security?updated=1&amp;ts=1797864734</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: yogsec/Hacking-Tools</title>
+      <link>https://github.com/yogsec/Hacking-Tools</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: A curated list of 900+ penetration testing and ethical hacking tools. | 最后推送: 2026-12-21T10:45:52Z | 最后更新: 2026-12-21T05:25:51Z</description>
+      <pubDate>2026-12-21T14:52:14Z</pubDate>
+      <guid isPermaLink="true">https://github.com/yogsec/Hacking-Tools?updated=1&amp;ts=1797864734</guid>
+    </item>
+    <item>
       <title>BYOVD🚀 新项目: MeTheHan/FrameForge</title>
       <link>https://github.com/MeTheHan/FrameForge</link>
       <description>新发现的BYOVD/EDR对抗项目。描述: Anti-cheat safe, closed-loop AI PC game optimizer for Windows. 4D Pareto + self-learning ML, 5s silicon bench, PresentMon proof &amp; 1-click SHA-256 undo. | 最后推送: 2026-12-20T23:38:42Z | 最后更新: 2026-12-20T23:38:32Z</description>
@@ -103178,6 +103192,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 05:09:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:52:14 GMT</lastBuildDate>
   </channel>
 </rss>
