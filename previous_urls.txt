@@ -1,4 +1,7 @@
 https://github.com/gmh5225/awesome-game-security
+https://github.com/RanaKhan77/awesome-cyber-security-heaven
+https://github.com/ExSIEM/ExSIEM
+https://github.com/MeTheHan/FrameForge
 https://github.com/xiangyuyan0106-spec/my-github-watcher
 https://github.com/FzRsLLaSheR/TheWatcher
 https://github.com/didntchooseaname/loldrivers-database
@@ -8,7 +11,6 @@ https://github.com/jjam3774/ruby-devops-toolkit
 https://github.com/yogsec/Hacking-Tools
 https://github.com/killvxk/gitweekly
 https://github.com/indocanadian416/CyberDetect
-https://github.com/ExSIEM/ExSIEM
 https://github.com/l0n3m4n/SearchToolkit
 https://github.com/J1ezds/some-star
 https://github.com/asdfghjkl-cmd-wq/deep-freeze-killer
@@ -18,7 +20,6 @@ https://github.com/danielguillaumont/daredevil
 https://github.com/pjcampbe11/velociraptor-detection-stack
 https://github.com/ParityLock/VoidBox
 https://github.com/xstrace/Delta
-https://github.com/RanaKhan77/awesome-cyber-security-heaven
 https://github.com/Ghostasky/ALLStarRepo
 https://github.com/JameZUK/Arkana
 https://github.com/Hika-sec/Terminator
@@ -27,4 +28,3 @@ https://github.com/mbambosiphiwamandla-prog/byovdwatch
 https://github.com/MaikCyberSec/Threat-Hunting-
 https://github.com/IamClumsy/alert-fatigue
 https://github.com/aarohasapkota/threat-hunt-2026
-https://github.com/enhansome/enhansome-game-security
