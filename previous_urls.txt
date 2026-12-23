@@ -1,12 +1,13 @@
-https://github.com/gmh5225/awesome-game-security
-https://github.com/RanaKhan77/awesome-cyber-security-heaven
-https://github.com/killvxk/gitweekly
 https://github.com/adithyaramadugu-2207/siem_detections
+https://github.com/gmh5225/awesome-game-security
+https://github.com/satya-sl/bdapiutil-process-killer
+https://github.com/RanaKhan77/awesome-cyber-security-heaven
+https://github.com/didntchooseaname/loldrivers-database
 https://github.com/xiangyuyan0106-spec/my-github-watcher
 https://github.com/FzRsLLaSheR/TheWatcher
+https://github.com/killvxk/gitweekly
 https://github.com/JoasASantos/Awesome-Red-Team-Operations
 https://github.com/indocanadian416/CyberDetect
-https://github.com/didntchooseaname/loldrivers-database
 https://github.com/luckystars0612/skills
 https://github.com/yogsec/Hacking-Tools
 https://github.com/J1ezds/some-star
@@ -27,4 +28,3 @@ https://github.com/pjcampbe11/velociraptor-detection-stack
 https://github.com/ParityLock/VoidBox
 https://github.com/xstrace/Delta
 https://github.com/JameZUK/Arkana
-https://github.com/Hika-sec/Terminator

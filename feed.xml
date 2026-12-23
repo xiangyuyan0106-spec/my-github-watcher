@@ -2,6 +2,27 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD🚀 新项目: satya-sl/bdapiutil-process-killer</title>
+      <link>https://github.com/satya-sl/bdapiutil-process-killer</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: No description | 最后推送: 2026-12-23T09:40:31Z | 最后更新: 2026-12-23T09:40:35Z</description>
+      <pubDate>2026-12-23T13:31:23Z</pubDate>
+      <guid isPermaLink="true">https://github.com/satya-sl/bdapiutil-process-killer?new=1&amp;ts=1798032683</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: gmh5225/awesome-game-security</title>
+      <link>https://github.com/gmh5225/awesome-game-security</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: awesome game security [Welcome to PR] | 最后推送: 2026-12-23T13:28:31Z | 最后更新: 2026-12-23T11:50:52Z</description>
+      <pubDate>2026-12-23T13:31:23Z</pubDate>
+      <guid isPermaLink="true">https://github.com/gmh5225/awesome-game-security?updated=1&amp;ts=1798032683</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: JoasASantos/Awesome-Red-Team-Operations</title>
+      <link>https://github.com/JoasASantos/Awesome-Red-Team-Operations</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: No description | 最后推送: 2026-12-22T18:16:57Z | 最后更新: 2026-12-23T12:25:34Z</description>
+      <pubDate>2026-12-23T13:31:23Z</pubDate>
+      <guid isPermaLink="true">https://github.com/JoasASantos/Awesome-Red-Team-Operations?updated=1&amp;ts=1798032683</guid>
+    </item>
+    <item>
       <title>BYOVD📢 更新: MeTheHan/FrameForge</title>
       <link>https://github.com/MeTheHan/FrameForge</link>
       <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: Anti-cheat safe, closed-loop AI PC game optimizer for Windows. 4D Pareto + self-learning ML, 5s silicon bench, PresentMon proof &amp; 1-click SHA-256 undo. | 最后推送: 2026-12-20T23:38:42Z | 最后更新: 2026-12-23T00:04:15Z</description>
@@ -103276,6 +103297,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:45:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:31:23 GMT</lastBuildDate>
   </channel>
 </rss>
