@@ -2,6 +2,20 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD📢 更新: MeTheHan/FrameForge</title>
+      <link>https://github.com/MeTheHan/FrameForge</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: Anti-cheat safe, closed-loop AI PC game optimizer for Windows. 4D Pareto + self-learning ML, 5s silicon bench, PresentMon proof &amp; 1-click SHA-256 undo. | 最后推送: 2026-12-20T23:38:42Z | 最后更新: 2026-12-23T00:04:15Z</description>
+      <pubDate>2026-12-23T05:45:05Z</pubDate>
+      <guid isPermaLink="true">https://github.com/MeTheHan/FrameForge?updated=1&amp;ts=1798004705</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: JameZUK/Arkana</title>
+      <link>https://github.com/JameZUK/Arkana</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: Arkana - Your entire malware analysis lab, behind one AI prompt. 250+ MCP tools for binary analysis with Claude Code or other MCP | 最后推送: 2026-12-12T12:08:00Z | 最后更新: 2026-12-23T00:34:03Z</description>
+      <pubDate>2026-12-23T05:45:05Z</pubDate>
+      <guid isPermaLink="true">https://github.com/JameZUK/Arkana?updated=1&amp;ts=1798004705</guid>
+    </item>
+    <item>
       <title>BYOVD🚀 新项目: JoasASantos/Awesome-Red-Team-Operations</title>
       <link>https://github.com/JoasASantos/Awesome-Red-Team-Operations</link>
       <description>新发现的BYOVD/EDR对抗项目。描述: No description | 最后推送: 2026-12-22T18:16:57Z | 最后更新: 2026-12-22T17:38:45Z</description>
@@ -103262,6 +103276,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 22:55:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:45:05 GMT</lastBuildDate>
   </channel>
 </rss>

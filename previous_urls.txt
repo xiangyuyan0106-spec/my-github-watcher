@@ -1,9 +1,11 @@
 https://github.com/gmh5225/awesome-game-security
-https://github.com/JoasASantos/Awesome-Red-Team-Operations
+https://github.com/RanaKhan77/awesome-cyber-security-heaven
+https://github.com/killvxk/gitweekly
 https://github.com/adithyaramadugu-2207/siem_detections
-https://github.com/indocanadian416/CyberDetect
 https://github.com/xiangyuyan0106-spec/my-github-watcher
 https://github.com/FzRsLLaSheR/TheWatcher
+https://github.com/JoasASantos/Awesome-Red-Team-Operations
+https://github.com/indocanadian416/CyberDetect
 https://github.com/didntchooseaname/loldrivers-database
 https://github.com/luckystars0612/skills
 https://github.com/yogsec/Hacking-Tools
@@ -14,12 +16,10 @@ https://github.com/feralcloudshaft/vyazms
 https://github.com/ExSIEM/ExSIEM
 https://github.com/l0n3m4n/SearchToolkit
 https://github.com/Ghostasky/ALLStarRepo
-https://github.com/RanaKhan77/awesome-cyber-security-heaven
 https://github.com/MeTheHan/FrameForge
 https://github.com/nadsec-labs/NADSEC-BLUEOPS
 https://github.com/b1ank1108/awesome-stars
 https://github.com/jjam3774/ruby-devops-toolkit
-https://github.com/killvxk/gitweekly
 https://github.com/asdfghjkl-cmd-wq/deep-freeze-killer
 https://github.com/Dragon-Lady/linux-supply-chain-guard
 https://github.com/RichardBarron27/RichardBarron27
