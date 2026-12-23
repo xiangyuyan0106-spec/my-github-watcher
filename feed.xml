@@ -2,6 +2,27 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD📢 更新: gmh5225/awesome-game-security</title>
+      <link>https://github.com/gmh5225/awesome-game-security</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: awesome game security [Welcome to PR] | 最后推送: 2026-12-23T22:43:16Z | 最后更新: 2026-12-23T19:24:52Z</description>
+      <pubDate>2026-12-23T22:47:28Z</pubDate>
+      <guid isPermaLink="true">https://github.com/gmh5225/awesome-game-security?updated=1&amp;ts=1798066048</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: MeTheHan/FrameForge</title>
+      <link>https://github.com/MeTheHan/FrameForge</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: Anti-cheat safe, closed-loop AI PC game optimizer for Windows. 4D Pareto + self-learning ML, 5s silicon bench, PresentMon proof &amp; 1-click SHA-256 undo. | 最后推送: 2026-12-23T15:27:36Z | 最后更新: 2026-12-23T15:17:47Z</description>
+      <pubDate>2026-12-23T22:47:28Z</pubDate>
+      <guid isPermaLink="true">https://github.com/MeTheHan/FrameForge?updated=1&amp;ts=1798066048</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: yogsec/Hacking-Tools</title>
+      <link>https://github.com/yogsec/Hacking-Tools</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: A curated list of 900+ penetration testing and ethical hacking tools. | 最后推送: 2026-12-22T05:12:13Z | 最后更新: 2026-12-23T18:18:42Z</description>
+      <pubDate>2026-12-23T22:47:28Z</pubDate>
+      <guid isPermaLink="true">https://github.com/yogsec/Hacking-Tools?updated=1&amp;ts=1798066048</guid>
+    </item>
+    <item>
       <title>BYOVD🚀 新项目: satya-sl/bdapiutil-process-killer</title>
       <link>https://github.com/satya-sl/bdapiutil-process-killer</link>
       <description>新发现的BYOVD/EDR对抗项目。描述: No description | 最后推送: 2026-12-23T09:40:31Z | 最后更新: 2026-12-23T09:40:35Z</description>
@@ -103297,6 +103318,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:31:23 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:47:28 GMT</lastBuildDate>
   </channel>
 </rss>
