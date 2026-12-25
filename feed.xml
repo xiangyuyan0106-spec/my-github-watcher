@@ -2,6 +2,20 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD🚀 新项目: bob-dev-byovd/bmuk</title>
+      <link>https://github.com/bob-dev-byovd/bmuk</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: bob-dev-byocd official web page | 最后推送: 2026-12-25T10:47:15Z | 最后更新: 2026-10-26T05:09:19Z</description>
+      <pubDate>2026-12-25T13:30:04Z</pubDate>
+      <guid isPermaLink="true">https://github.com/bob-dev-byovd/bmuk?new=1&amp;ts=1798205404</guid>
+    </item>
+    <item>
+      <title>BYOVD🚀 新项目: saintzeroday/zds-core</title>
+      <link>https://github.com/saintzeroday/zds-core</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Open-source cybersecurity defense platform — single standalone executable for Windows, macOS, and Linux, zero external database. | 最后推送: 2026-12-25T06:18:01Z | 最后更新: 2026-12-25T06:29:10Z</description>
+      <pubDate>2026-12-25T13:30:04Z</pubDate>
+      <guid isPermaLink="true">https://github.com/saintzeroday/zds-core?new=1&amp;ts=1798205404</guid>
+    </item>
+    <item>
       <title>BYOVD🚀 新项目: Hika-sec/Terminator</title>
       <link>https://github.com/Hika-sec/Terminator</link>
       <description>新发现的BYOVD/EDR对抗项目。描述: Windows Ring0 process termination via BYOVD, abusing vulnerable signed drivers. Supports process discovery and kernel-level termination. Demonstrates driver abuse risks and EDR evasion, highlighting the need for driver blocklists, integrity checks, and kernel threat monitoring. | 最后推送: 2026-12-12T00:07:00Z | 最后更新: 2026-12-20T02:23:32Z</description>
@@ -103374,6 +103388,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:38:54 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:30:04 GMT</lastBuildDate>
   </channel>
 </rss>
