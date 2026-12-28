@@ -2,6 +2,34 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD🚀 新项目: kathaleenprahm/byovd-guard</title>
+      <link>https://github.com/kathaleenprahm/byovd-guard</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Windows kernel security tool that audits loaded drivers against known vulnerable driver hashes (LOLDrivers) and blocks BYOVD exploitation. | 最后推送: 2026-12-28T14:49:12Z | 最后更新: 2026-12-28T16:07:11Z</description>
+      <pubDate>2026-12-28T16:11:56Z</pubDate>
+      <guid isPermaLink="true">https://github.com/kathaleenprahm/byovd-guard?new=1&amp;ts=1798474316</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: gmh5225/awesome-game-security</title>
+      <link>https://github.com/gmh5225/awesome-game-security</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: awesome game security [Welcome to PR] | 最后推送: 2026-12-28T14:41:39Z | 最后更新: 2026-12-28T11:44:58Z</description>
+      <pubDate>2026-12-28T16:11:56Z</pubDate>
+      <guid isPermaLink="true">https://github.com/gmh5225/awesome-game-security?updated=1&amp;ts=1798474316</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: saintzeroday/zds-core</title>
+      <link>https://github.com/saintzeroday/zds-core</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: Open-source cybersecurity defense platform — single standalone executable for Windows, macOS, and Linux, zero external database. | 最后推送: 2026-12-28T04:59:43Z | 最后更新: 2026-12-28T14:02:15Z</description>
+      <pubDate>2026-12-28T16:11:56Z</pubDate>
+      <guid isPermaLink="true">https://github.com/saintzeroday/zds-core?updated=1&amp;ts=1798474316</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: JoasASantos/Awesome-Red-Team-Operations</title>
+      <link>https://github.com/JoasASantos/Awesome-Red-Team-Operations</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: No description | 最后推送: 2026-12-25T04:11:41Z | 最后更新: 2026-12-28T10:15:41Z</description>
+      <pubDate>2026-12-28T16:11:56Z</pubDate>
+      <guid isPermaLink="true">https://github.com/JoasASantos/Awesome-Red-Team-Operations?updated=1&amp;ts=1798474316</guid>
+    </item>
+    <item>
       <title>BYOVD📢 更新: gmh5225/awesome-game-security</title>
       <link>https://github.com/gmh5225/awesome-game-security</link>
       <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: awesome game security [Welcome to PR] | 最后推送: 2026-12-28T05:43:48Z | 最后更新: 2026-12-28T00:46:19Z</description>
@@ -103535,6 +103563,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:53:44 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 16:11:57 GMT</lastBuildDate>
   </channel>
 </rss>
