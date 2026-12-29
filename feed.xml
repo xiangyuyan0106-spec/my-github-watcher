@@ -2,6 +2,34 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD📢 更新: gmh5225/awesome-game-security</title>
+      <link>https://github.com/gmh5225/awesome-game-security</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: awesome game security [Welcome to PR] | 最后推送: 2026-12-29T23:14:43Z | 最后更新: 2026-12-29T23:06:25Z</description>
+      <pubDate>2026-12-29T23:24:41Z</pubDate>
+      <guid isPermaLink="true">https://github.com/gmh5225/awesome-game-security?updated=1&amp;ts=1798586682</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: yogsec/Hacking-Tools</title>
+      <link>https://github.com/yogsec/Hacking-Tools</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: A curated list of 900+ penetration testing and ethical hacking tools. | 最后推送: 2026-12-29T14:23:44Z | 最后更新: 2026-12-29T23:19:38Z</description>
+      <pubDate>2026-12-29T23:24:41Z</pubDate>
+      <guid isPermaLink="true">https://github.com/yogsec/Hacking-Tools?updated=1&amp;ts=1798586682</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: saintzeroday/zds-core</title>
+      <link>https://github.com/saintzeroday/zds-core</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: Open-source cybersecurity defense platform — single standalone executable for Windows, macOS, and Linux, zero external database. | 最后推送: 2026-12-28T04:59:43Z | 最后更新: 2026-12-29T22:29:26Z</description>
+      <pubDate>2026-12-29T23:24:41Z</pubDate>
+      <guid isPermaLink="true">https://github.com/saintzeroday/zds-core?updated=1&amp;ts=1798586682</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: JoasASantos/Awesome-Red-Team-Operations</title>
+      <link>https://github.com/JoasASantos/Awesome-Red-Team-Operations</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: No description | 最后推送: 2026-12-25T04:11:41Z | 最后更新: 2026-12-29T20:21:54Z</description>
+      <pubDate>2026-12-29T23:24:41Z</pubDate>
+      <guid isPermaLink="true">https://github.com/JoasASantos/Awesome-Red-Team-Operations?updated=1&amp;ts=1798586682</guid>
+    </item>
+    <item>
       <title>BYOVD🚀 新项目: pjcampbe11/velociraptor-detection-stack</title>
       <link>https://github.com/pjcampbe11/velociraptor-detection-stack</link>
       <description>新发现的BYOVD/EDR对抗项目。描述: A field guide and toolkit for threat hunters and incident responders | 最后推送: 2026-12-17T20:47:19Z | 最后更新: 2026-12-17T09:34:45Z</description>
@@ -103661,6 +103689,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 14:52:22 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 23:24:42 GMT</lastBuildDate>
   </channel>
 </rss>
