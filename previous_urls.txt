@@ -1,11 +1,12 @@
+https://github.com/ytisf/theZoo
 https://github.com/gmh5225/awesome-game-security
 https://github.com/adithyaramadugu-2207/siem_detections
+https://github.com/J1ezds/some-star
 https://github.com/xiangyuyan0106-spec/my-github-watcher
 https://github.com/FzRsLLaSheR/TheWatcher
 https://github.com/yogsec/Hacking-Tools
 https://github.com/indocanadian416/CyberDetect
 https://github.com/didntchooseaname/loldrivers-database
-https://github.com/J1ezds/some-star
 https://github.com/ExSIEM/ExSIEM
 https://github.com/Hika-sec/Terminator
 https://github.com/Ghostasky/ALLStarRepo
@@ -27,4 +28,3 @@ https://github.com/asdfghjkl-cmd-wq/deep-freeze-killer
 https://github.com/Dragon-Lady/linux-supply-chain-guard
 https://github.com/RichardBarron27/RichardBarron27
 https://github.com/pjcampbe11/velociraptor-detection-stack
-https://github.com/ParityLock/VoidBox
