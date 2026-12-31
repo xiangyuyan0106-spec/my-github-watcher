@@ -2,6 +2,34 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD📢 更新: gmh5225/awesome-game-security</title>
+      <link>https://github.com/gmh5225/awesome-game-security</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: awesome game security [Welcome to PR] | 最后推送: 2026-12-31T22:55:54Z | 最后更新: 2026-12-31T15:02:12Z</description>
+      <pubDate>2026-12-31T23:23:32Z</pubDate>
+      <guid isPermaLink="true">https://github.com/gmh5225/awesome-game-security?updated=1&amp;ts=1798759412</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: yogsec/Hacking-Tools</title>
+      <link>https://github.com/yogsec/Hacking-Tools</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: A curated list of 900+ penetration testing and ethical hacking tools. | 最后推送: 2026-12-31T21:58:19Z | 最后更新: 2026-12-31T17:49:51Z</description>
+      <pubDate>2026-12-31T23:23:32Z</pubDate>
+      <guid isPermaLink="true">https://github.com/yogsec/Hacking-Tools?updated=1&amp;ts=1798759412</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: ytisf/theZoo</title>
+      <link>https://github.com/ytisf/theZoo</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: A repository of LIVE malwares for your own joy and pleasure. theZoo is a project created to make the possibility of malware analysis open and available to the public. | 最后推送: 2026-12-30T06:47:08Z | 最后更新: 2026-12-31T15:43:33Z</description>
+      <pubDate>2026-12-31T23:23:32Z</pubDate>
+      <guid isPermaLink="true">https://github.com/ytisf/theZoo?updated=1&amp;ts=1798759412</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: saintzeroday/zds-core</title>
+      <link>https://github.com/saintzeroday/zds-core</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: Open-source cybersecurity defense platform — single standalone executable for Windows, macOS, and Linux, zero external database. | 最后推送: 2026-12-28T04:59:43Z | 最后更新: 2026-12-31T16:44:45Z</description>
+      <pubDate>2026-12-31T23:23:32Z</pubDate>
+      <guid isPermaLink="true">https://github.com/saintzeroday/zds-core?updated=1&amp;ts=1798759412</guid>
+    </item>
+    <item>
       <title>BYOVD🚀 新项目: ParityLock/VoidBox</title>
       <link>https://github.com/ParityLock/VoidBox</link>
       <description>新发现的BYOVD/EDR对抗项目。描述: Local Windows Sandbox malware analysis tool (Any.Run-inspired): behavioral analyzer, YARA scanner, TLS SNI / PCAP-Lite, crypto-clipper watchdog &amp; right-click VirusTotal checker. | 最后推送: 2026-12-17T12:38:51Z | 最后更新: 2026-12-28T14:36:03Z</description>
@@ -103808,6 +103836,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:18:05 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 23:23:32 GMT</lastBuildDate>
   </channel>
 </rss>
