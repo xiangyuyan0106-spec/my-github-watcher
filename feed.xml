@@ -2,6 +2,27 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>BYOVD🚀 新项目: ParityLock/VoidBox</title>
+      <link>https://github.com/ParityLock/VoidBox</link>
+      <description>新发现的BYOVD/EDR对抗项目。描述: Local Windows Sandbox malware analysis tool (Any.Run-inspired): behavioral analyzer, YARA scanner, TLS SNI / PCAP-Lite, crypto-clipper watchdog &amp; right-click VirusTotal checker. | 最后推送: 2026-12-17T12:38:51Z | 最后更新: 2026-12-28T14:36:03Z</description>
+      <pubDate>2026-12-31T14:18:05Z</pubDate>
+      <guid isPermaLink="true">https://github.com/ParityLock/VoidBox?new=1&amp;ts=1798726685</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: gmh5225/awesome-game-security</title>
+      <link>https://github.com/gmh5225/awesome-game-security</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: awesome game security [Welcome to PR] | 最后推送: 2026-12-31T14:06:08Z | 最后更新: 2026-12-31T06:28:07Z</description>
+      <pubDate>2026-12-31T14:18:05Z</pubDate>
+      <guid isPermaLink="true">https://github.com/gmh5225/awesome-game-security?updated=1&amp;ts=1798726685</guid>
+    </item>
+    <item>
+      <title>BYOVD📢 更新: ytisf/theZoo</title>
+      <link>https://github.com/ytisf/theZoo</link>
+      <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: A repository of LIVE malwares for your own joy and pleasure. theZoo is a project created to make the possibility of malware analysis open and available to the public. | 最后推送: 2026-12-30T06:47:08Z | 最后更新: 2026-12-31T08:06:07Z</description>
+      <pubDate>2026-12-31T14:18:05Z</pubDate>
+      <guid isPermaLink="true">https://github.com/ytisf/theZoo?updated=1&amp;ts=1798726685</guid>
+    </item>
+    <item>
       <title>BYOVD📢 更新: ytisf/theZoo</title>
       <link>https://github.com/ytisf/theZoo</link>
       <description>项目有重要更新，可能发布了新版本或添加了新功能。描述: A repository of LIVE malwares for your own joy and pleasure. theZoo is a project created to make the possibility of malware analysis open and available to the public. | 最后推送: 2026-12-30T06:47:08Z | 最后更新: 2026-12-31T03:21:59Z</description>
@@ -103787,6 +103808,6 @@
     <link>https://github.com/xiangyuyan0106-spec/my-github-watcher</link>
     <description>监控BYOVD及EDR对抗项目的更新和新出现</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 05:57:49 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:18:05 GMT</lastBuildDate>
   </channel>
 </rss>
